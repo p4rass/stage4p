@@ -1,0 +1,3188 @@
+[
+  {
+    "subject": "Captain Grant",
+    "predicate": "was",
+    "object": "lost at sea",
+    "chunk_id": 1
+  },
+  {
+    "subject": "The Britannia",
+    "predicate": "was",
+    "object": "shipwrecked",
+    "chunk_id": 1
+  },
+  {
+    "subject": "Miss Grant",
+    "predicate": "is",
+    "object": "daughter of Captain Grant",
+    "chunk_id": 1
+  },
+  {
+    "subject": "Robert Grant",
+    "predicate": "is",
+    "object": "brother of Miss Grant",
+    "chunk_id": 1
+  },
+  {
+    "subject": "Lord Glenarvan",
+    "predicate": "owned",
+    "object": "Malcolm Castle",
+    "chunk_id": 1
+  },
+  {
+    "subject": "Lord Glenarvan",
+    "predicate": "was",
+    "object": "married to Miss Helena Tuffnel",
+    "chunk_id": 1
+  },
+  {
+    "subject": "Miss Helena Tuffnel",
+    "predicate": "is",
+    "object": "daughter of William Tuffnel",
+    "chunk_id": 1
+  },
+  {
+    "subject": "Lord Glenarvan",
+    "predicate": "had",
+    "object": "constructed The Duncan",
+    "chunk_id": 1
+  },
+  {
+    "subject": "The Duncan",
+    "predicate": "was",
+    "object": "designed for travel",
+    "chunk_id": 1
+  },
+  {
+    "subject": "Lady Helena",
+    "predicate": "used",
+    "object": "The Duncan for travel",
+    "chunk_id": 1
+  },
+  {
+    "subject": "Captain",
+    "predicate": "was",
+    "object": "confident",
+    "chunk_id": 3
+  },
+  {
+    "subject": "Captain Grant",
+    "predicate": "cherished",
+    "object": "desire to see Miss Mary happy",
+    "chunk_id": 3
+  },
+  {
+    "subject": "Captain Grant",
+    "predicate": "interested in",
+    "object": "Miss Mary",
+    "chunk_id": 3
+  },
+  {
+    "subject": "Captain Grant",
+    "predicate": "concealed",
+    "object": "feeling for Miss Mary",
+    "chunk_id": 3
+  },
+  {
+    "subject": "Learned geographer",
+    "predicate": "was",
+    "object": "happiest man in the southern hemisphere",
+    "chunk_id": 3
+  },
+  {
+    "subject": "Learned geographer",
+    "predicate": "studied",
+    "object": "maps",
+    "chunk_id": 3
+  },
+  {
+    "subject": "Learned geographer",
+    "predicate": "discussed",
+    "object": "daily with Mr Olbinett",
+    "chunk_id": 3
+  },
+  {
+    "subject": "Paganel",
+    "predicate": "had",
+    "object": "all the passengers on his side except the major",
+    "chunk_id": 3
+  },
+  {
+    "subject": "Major",
+    "predicate": "was",
+    "object": "indifferent to geographical questions",
+    "chunk_id": 3
+  },
+  {
+    "subject": "Nobody on board",
+    "predicate": "knew",
+    "object": "Spanish",
+    "chunk_id": 3
+  },
+  {
+    "subject": "Duncan",
+    "predicate": "departed from",
+    "object": "Glasgow",
+    "chunk_id": 3
+  },
+  {
+    "subject": "Lord Glenarvan",
+    "predicate": "owned",
+    "object": "the yacht",
+    "chunk_id": 3
+  },
+  {
+    "subject": "Duncan's prow",
+    "predicate": "headed toward",
+    "object": "the strait of the celebrated geographer",
+    "chunk_id": 3
+  },
+  {
+    "subject": "Paganel's telescope",
+    "predicate": "gave",
+    "object": "only a vague idea of these American shores",
+    "chunk_id": 3
+  },
+  {
+    "subject": "Duncan",
+    "predicate": "entered",
+    "object": "without hesitation",
+    "chunk_id": 3
+  },
+  {
+    "subject": "Exact length",
+    "predicate": "is",
+    "object": "three hundred and seventy-six miles",
+    "chunk_id": 3
+  },
+  {
+    "subject": "Ships of the greatest tonnage",
+    "predicate": "can always find deep water",
+    "object": "even near its shores",
+    "chunk_id": 3
+  },
+  {
+    "subject": "Tips of her yards",
+    "predicate": "would graze the branches",
+    "object": "of the beeches that hung over the waves",
+    "chunk_id": 3
+  },
+  {
+    "subject": "During the first hours of the passage",
+    "predicate": "till you reach Cape Gregory",
+    "object": "the shores are low and sandy",
+    "chunk_id": 3
+  },
+  {
+    "subject": "The Duncan",
+    "predicate": "belonged to",
+    "object": "Lord Glenarvan",
+    "chunk_id": 0
+  },
+  {
+    "subject": "Lord Edward Glenarvan",
+    "predicate": "was on board",
+    "object": "the Duncan",
+    "chunk_id": 0
+  },
+  {
+    "subject": "Lady Helena",
+    "predicate": "was on board",
+    "object": "the Duncan",
+    "chunk_id": 0
+  },
+  {
+    "subject": "Major MacNabb",
+    "predicate": "was on board",
+    "object": "the Duncan",
+    "chunk_id": 0
+  },
+  {
+    "subject": "The Duncan",
+    "predicate": "departed from",
+    "object": "Glasgow",
+    "chunk_id": 0
+  },
+  {
+    "subject": "Captain Mangles",
+    "predicate": "informed",
+    "object": "Lord Glenarvan about a shark",
+    "chunk_id": 0
+  },
+  {
+    "subject": "Shark",
+    "predicate": "was",
+    "object": "sporting in the wake of the yacht",
+    "chunk_id": 0
+  },
+  {
+    "subject": "Captain Mangles",
+    "predicate": "thought",
+    "object": "it was a large shark",
+    "chunk_id": 0
+  },
+  {
+    "subject": "Lord Glenarvan",
+    "predicate": "summoned",
+    "object": "Lady Helena",
+    "chunk_id": 0
+  },
+  {
+    "subject": "Lady Helena",
+    "predicate": "joined",
+    "object": "Lord Glenarvan on deck",
+    "chunk_id": 0
+  },
+  {
+    "subject": "Captain Mangles",
+    "predicate": "gave orders",
+    "object": "to catch the shark",
+    "chunk_id": 0
+  },
+  {
+    "subject": "Shark",
+    "predicate": "hooked itself",
+    "object": "on the hook",
+    "chunk_id": 0
+  },
+  {
+    "subject": "Sailors",
+    "predicate": "hoisted",
+    "object": "the shark on deck",
+    "chunk_id": 0
+  },
+  {
+    "subject": "Shark",
+    "predicate": "struggled violently",
+    "object": "after being hauled on deck",
+    "chunk_id": 0
+  },
+  {
+    "subject": "Sailor",
+    "predicate": "cut off",
+    "object": "the tail of the shark",
+    "chunk_id": 0
+  },
+  {
+    "subject": "Shark",
+    "predicate": "was ten feet long",
+    "object": "and weighed more than six hundred pounds",
+    "chunk_id": 0
+  },
+  {
+    "subject": "Shark",
+    "predicate": "had an empty stomach",
+    "object": "when cut open",
+    "chunk_id": 0
+  },
+  {
+    "subject": "Sailors",
+    "predicate": "examined the stomach of the shark",
+    "object": "for a bullet or rock",
+    "chunk_id": 0
+  },
+  {
+    "subject": "Shark's stomach",
+    "predicate": "contained a bulky object",
+    "object": "firmly imbedded in the viscera",
+    "chunk_id": 0
+  },
+  {
+    "subject": "Sailor",
+    "predicate": "displayed the object",
+    "object": "on the cabin-table",
+    "chunk_id": 0
+  },
+  {
+    "subject": "Lord Glenarvan",
+    "predicate": "examined the bottle",
+    "object": "found under unusual circumstances",
+    "chunk_id": 0
+  },
+  {
+    "subject": "Bottle",
+    "predicate": "was placed on the cabin-table",
+    "object": "around which Lord Glenarvan and others took their seats",
+    "chunk_id": 0
+  },
+  {
+    "subject": "Captain Mangles",
+    "predicate": "compliments",
+    "object": "Robert",
+    "chunk_id": 2
+  },
+  {
+    "subject": "Robert",
+    "predicate": "mocks",
+    "object": "sea-sickness",
+    "chunk_id": 2
+  },
+  {
+    "subject": "Robert",
+    "predicate": "perched",
+    "object": "at mast-head",
+    "chunk_id": 2
+  },
+  {
+    "subject": "Mary",
+    "predicate": "feared",
+    "object": "Robert's position",
+    "chunk_id": 2
+  },
+  {
+    "subject": "Captain Mangles",
+    "predicate": "promised",
+    "object": "a famous sailor to Captain Grant",
+    "chunk_id": 2
+  },
+  {
+    "subject": "Heaven",
+    "predicate": "heard",
+    "object": "Captain Mangles",
+    "chunk_id": 2
+  },
+  {
+    "subject": "Lady Helena",
+    "predicate": "wanted",
+    "object": "to examine the Duncan",
+    "chunk_id": 2
+  },
+  {
+    "subject": "The crew",
+    "predicate": "were quartered",
+    "object": "between-decks",
+    "chunk_id": 2
+  },
+  {
+    "subject": "The Duncan",
+    "predicate": "was",
+    "object": "a part of old Caledonia",
+    "chunk_id": 2
+  },
+  {
+    "subject": "Olbinett",
+    "predicate": "was",
+    "object": "an excellent manager",
+    "chunk_id": 2
+  },
+  {
+    "subject": "MacNabb",
+    "predicate": "was",
+    "object": "absorbed in smoke of his cigar",
+    "chunk_id": 2
+  },
+  {
+    "subject": "The unknown passenger",
+    "predicate": "seemed to have",
+    "object": "intelligent and lively person",
+    "chunk_id": 2
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "followed",
+    "object": "the steps of his guide",
+    "chunk_id": 4
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "perceived",
+    "object": "his embarrassment increasing with the difficulties of the way",
+    "chunk_id": 4
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "did not dare to question",
+    "object": "his guide",
+    "chunk_id": 4
+  },
+  {
+    "subject": "The catapaz",
+    "predicate": "stopped",
+    "object": "short",
+    "chunk_id": 4
+  },
+  {
+    "subject": "They",
+    "predicate": "were at the bottom of a narrow valley",
+    "object": "called 'quebradas'",
+    "chunk_id": 4
+  },
+  {
+    "subject": "The catapaz",
+    "predicate": "dismounted",
+    "object": "and waited",
+    "chunk_id": 4
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "asked",
+    "object": "'Have you lost your way?'",
+    "chunk_id": 4
+  },
+  {
+    "subject": "The catapaz",
+    "predicate": "replied",
+    "object": "'No, my lord,'",
+    "chunk_id": 4
+  },
+  {
+    "subject": "The catapaz",
+    "predicate": "said",
+    "object": "'But we are not at the pass of Antuco?'",
+    "chunk_id": 4
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "replied",
+    "object": "'We are.'",
+    "chunk_id": 4
+  },
+  {
+    "subject": "The catapaz",
+    "predicate": "said",
+    "object": "'Are you not mistaken?'",
+    "chunk_id": 4
+  },
+  {
+    "subject": "The catapaz",
+    "predicate": "said",
+    "object": "'Here are the remains of a fire made by the Indians,'",
+    "chunk_id": 4
+  },
+  {
+    "subject": "The catapaz",
+    "predicate": "said",
+    "object": "'and the tracks left by their horses.'",
+    "chunk_id": 4
+  },
+  {
+    "subject": "The catapaz",
+    "predicate": "said",
+    "object": "'Well, they passed this way?'",
+    "chunk_id": 4
+  },
+  {
+    "subject": "The catapaz",
+    "predicate": "said",
+    "object": "'Yes; but we cannot The last earthquake has made it impracticable.'",
+    "chunk_id": 4
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "settled with the catapaz",
+    "object": "and dismissed him, his peons, and his mules",
+    "chunk_id": 4
+  },
+  {
+    "subject": "Captain Grant",
+    "predicate": "died",
+    "object": "on the mountain",
+    "chunk_id": 5
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "found",
+    "object": "Captain Grant's body",
+    "chunk_id": 5
+  },
+  {
+    "subject": "A condor",
+    "predicate": "carried",
+    "object": "Captain Grant's body",
+    "chunk_id": 5
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "shot",
+    "object": "the condor",
+    "chunk_id": 5
+  },
+  {
+    "subject": "Robert Grant",
+    "predicate": "was rescued",
+    "object": "by Glenarvan",
+    "chunk_id": 5
+  },
+  {
+    "subject": "The major",
+    "predicate": "took aim",
+    "object": "at the condor",
+    "chunk_id": 5
+  },
+  {
+    "subject": "A Patagonian",
+    "predicate": "found",
+    "object": "Glenarvan and his companions",
+    "chunk_id": 5
+  },
+  {
+    "subject": "The Patagonian",
+    "predicate": "met",
+    "object": "Glenarvan",
+    "chunk_id": 5
+  },
+  {
+    "subject": "The major",
+    "predicate": "pointed out",
+    "object": "the Patagonian to Glenarvan",
+    "chunk_id": 5
+  },
+  {
+    "subject": "The Patagonian",
+    "predicate": "took",
+    "object": "Glenarvan's hand",
+    "chunk_id": 5
+  },
+  {
+    "subject": "The valley",
+    "predicate": "had a stream",
+    "object": "nearby",
+    "chunk_id": 5
+  },
+  {
+    "subject": "The encampment",
+    "predicate": "was established",
+    "object": "under carob-trees",
+    "chunk_id": 5
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "refused",
+    "object": "a warm repast",
+    "chunk_id": 5
+  },
+  {
+    "subject": "The travelers",
+    "predicate": "had few supplies left",
+    "object": "after a few days",
+    "chunk_id": 5
+  },
+  {
+    "subject": "Thalcave",
+    "predicate": "did not comment",
+    "object": "on the line followed by the expedition",
+    "chunk_id": 6
+  },
+  {
+    "subject": "Thalcave",
+    "predicate": "understood",
+    "object": "that if they kept no definite course, they would not reach cities or villages",
+    "chunk_id": 6
+  },
+  {
+    "subject": "Thalcave",
+    "predicate": "was astonished",
+    "object": "to see that he did not guide the expedition but was being guided by it",
+    "chunk_id": 6
+  },
+  {
+    "subject": "Thalcave",
+    "predicate": "stopped his horse",
+    "object": "and turned towards Paganel",
+    "chunk_id": 6
+  },
+  {
+    "subject": "Road to Carmen",
+    "predicate": "was mentioned",
+    "object": "by Thalcave",
+    "chunk_id": 6
+  },
+  {
+    "subject": "Paganel",
+    "predicate": "spoke Spanish",
+    "object": "in his purest form",
+    "chunk_id": 6
+  },
+  {
+    "subject": "Thalcave",
+    "predicate": "resumed the conversation",
+    "object": "after an instant of silence",
+    "chunk_id": 6
+  },
+  {
+    "subject": "Thalcave",
+    "predicate": "asked",
+    "object": "if they were going to Carmen",
+    "chunk_id": 6
+  },
+  {
+    "subject": "Paganel",
+    "predicate": "answered",
+    "object": "no",
+    "chunk_id": 6
+  },
+  {
+    "subject": "Thalcave",
+    "predicate": "asked",
+    "object": "if they were going to Mendoza",
+    "chunk_id": 6
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "rejoined Paganel",
+    "object": "and asked what Thalcave said",
+    "chunk_id": 6
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "asked",
+    "object": "if he could explain the object of their expedition to Thalcave",
+    "chunk_id": 6
+  },
+  {
+    "subject": "Paganel",
+    "predicate": "answered",
+    "object": "it would be very difficult",
+    "chunk_id": 6
+  },
+  {
+    "subject": "Paganel",
+    "predicate": "said",
+    "object": "an Indian understands nothing of geography",
+    "chunk_id": 6
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "said",
+    "object": "is it the history, or the historian, that he cannot understand?",
+    "chunk_id": 6
+  },
+  {
+    "subject": "Paganel",
+    "predicate": "answered",
+    "object": "Ah, MacNabb, you still doubt my Spanish!",
+    "chunk_id": 6
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "asked",
+    "object": "try his worthy friend's Spanish",
+    "chunk_id": 6
+  },
+  {
+    "subject": "Paganel",
+    "predicate": "began a discourse",
+    "object": "on geography, frequently interrupted for want of words and from the difficulty of explaining to a half-ignorant savage details which were rather incomprehensible to him",
+    "chunk_id": 6
+  },
+  {
+    "subject": "Thalcave",
+    "predicate": "watched",
+    "object": "Paganel's manoeuvres without showing whether he comprehended or not",
+    "chunk_id": 6
+  },
+  {
+    "subject": "Thalcave",
+    "predicate": "did not stir",
+    "object": "or speak after the lesson ended",
+    "chunk_id": 6
+  },
+  {
+    "subject": "Thalcave",
+    "predicate": "said",
+    "object": "You are searching for a prisoner?",
+    "chunk_id": 6
+  },
+  {
+    "subject": "Paganel",
+    "predicate": "answered",
+    "object": "Yes",
+    "chunk_id": 6
+  },
+  {
+    "subject": "Thalcave",
+    "predicate": "indicated",
+    "object": "by a comparison, in the Indian manner, the course from west to east",
+    "chunk_id": 6
+  },
+  {
+    "subject": "Thalcave",
+    "predicate": "said",
+    "object": "the European was a slave of one of the Indian tribes that scour the plains",
+    "chunk_id": 6
+  },
+  {
+    "subject": "Thalcave",
+    "predicate": "learned",
+    "object": "that the European was with the cazique Calfoucoura on the line they had been following",
+    "chunk_id": 6
+  },
+  {
+    "subject": "Thalcave",
+    "predicate": "launched",
+    "object": "bolas",
+    "chunk_id": 7
+  },
+  {
+    "subject": "Ostrich",
+    "predicate": "was paralyzed",
+    "object": "by bolas",
+    "chunk_id": 7
+  },
+  {
+    "subject": "Indian",
+    "predicate": "captured",
+    "object": "ostrich",
+    "chunk_id": 7
+  },
+  {
+    "subject": "Partridges",
+    "predicate": "were brought back",
+    "object": "to camp",
+    "chunk_id": 7
+  },
+  {
+    "subject": "Ostrich",
+    "predicate": "was stripped",
+    "object": "of skin",
+    "chunk_id": 7
+  },
+  {
+    "subject": "Peccary",
+    "predicate": "was also stripped",
+    "object": "of skin",
+    "chunk_id": 7
+  },
+  {
+    "subject": "Armadillo",
+    "predicate": "was roasted",
+    "object": "in its own bony covering",
+    "chunk_id": 7
+  },
+  {
+    "subject": "Partridges",
+    "predicate": "were eaten",
+    "object": "for supper",
+    "chunk_id": 7
+  },
+  {
+    "subject": "Rounds of beef",
+    "predicate": "were kept",
+    "object": "for friends",
+    "chunk_id": 7
+  },
+  {
+    "subject": "Water",
+    "predicate": "was considered superior",
+    "object": "to wines",
+    "chunk_id": 7
+  },
+  {
+    "subject": "Horses",
+    "predicate": "were given dry fodder",
+    "object": "from ramada",
+    "chunk_id": 7
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "wrapped himself",
+    "object": "in poncho",
+    "chunk_id": 7
+  },
+  {
+    "subject": "Robert",
+    "predicate": "also wrapped himself",
+    "object": "in poncho",
+    "chunk_id": 7
+  },
+  {
+    "subject": "Night",
+    "predicate": "came",
+    "object": "on the plain",
+    "chunk_id": 7
+  },
+  {
+    "subject": "New moon",
+    "predicate": "illuminated",
+    "object": "the plain",
+    "chunk_id": 7
+  },
+  {
+    "subject": "Zodiacal light",
+    "predicate": "faded away",
+    "object": "in dark mist",
+    "chunk_id": 7
+  },
+  {
+    "subject": "Guamini",
+    "predicate": "flowed without a murmur",
+    "object": "while birds reposed",
+    "chunk_id": 7
+  },
+  {
+    "subject": "Desert silence",
+    "predicate": "reigned",
+    "object": "on the plain",
+    "chunk_id": 7
+  },
+  {
+    "subject": "Glenarvan, Robert, Thalcave",
+    "predicate": "enjoyed",
+    "object": "refreshing sleep",
+    "chunk_id": 7
+  },
+  {
+    "subject": "Horses",
+    "predicate": "lied down on ground",
+    "object": "after fatigue",
+    "chunk_id": 7
+  },
+  {
+    "subject": "Thaouka",
+    "predicate": "slept standing",
+    "object": "spirited in repose",
+    "chunk_id": 7
+  },
+  {
+    "subject": "The principal house",
+    "predicate": "had",
+    "object": "an elevated terrace",
+    "chunk_id": 8
+  },
+  {
+    "subject": "Inmates",
+    "predicate": "could",
+    "object": "fire upon the plunderers of the plain",
+    "chunk_id": 8
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "sought",
+    "object": "information",
+    "chunk_id": 8
+  },
+  {
+    "subject": "They",
+    "predicate": "did not stop",
+    "object": "and soon the feet of the horses struck the grassy sward of the first mountain slopes",
+    "chunk_id": 8
+  },
+  {
+    "subject": "An hour afterward",
+    "predicate": "the village",
+    "object": "appeared at the bottom of a narrow gorge",
+    "chunk_id": 8
+  },
+  {
+    "subject": "Fort Independence",
+    "predicate": "was crowned by",
+    "object": "embattled walls",
+    "chunk_id": 8
+  },
+  {
+    "subject": "Tandil",
+    "predicate": "was",
+    "object": "a village",
+    "chunk_id": 8
+  },
+  {
+    "subject": "Paganel",
+    "predicate": "gave",
+    "object": "his companions a brief account of the village of Tandil",
+    "chunk_id": 8
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "put",
+    "object": "the horses into the stable of a 'fonda'",
+    "chunk_id": 8
+  },
+  {
+    "subject": "Thalcave",
+    "predicate": "guided",
+    "object": "Paganel, the major, Robert, and he towards Fort Independence",
+    "chunk_id": 8
+  },
+  {
+    "subject": "They ascended",
+    "predicate": "the ridges of the mountains for a short time",
+    "object": "and arrived at the postern",
+    "chunk_id": 8
+  },
+  {
+    "subject": "A native sentinel",
+    "predicate": "guarded",
+    "object": "the postern, rather carelessly",
+    "chunk_id": 8
+  },
+  {
+    "subject": "They passed",
+    "predicate": "without difficulty",
+    "object": "and inferred either great negligence or extreme security",
+    "chunk_id": 8
+  },
+  {
+    "subject": "A few soldiers",
+    "predicate": "were exercising on the parade-ground of the fort",
+    "object": "the oldest of whom was not more than twenty and the youngest scarcely ten",
+    "chunk_id": 8
+  },
+  {
+    "subject": "The young soldiers",
+    "predicate": "carried",
+    "object": "a gun and a sword",
+    "chunk_id": 8
+  },
+  {
+    "subject": "Each of these young soldiers",
+    "predicate": "had",
+    "object": "a certain family resemblance",
+    "chunk_id": 8
+  },
+  {
+    "subject": "The corporal who commanded",
+    "predicate": "resembled them too",
+    "object": "they were twelve brothers, who were parading under the orders of the thirteenth",
+    "chunk_id": 8
+  },
+  {
+    "subject": "Paganel",
+    "predicate": "remembered",
+    "object": "his Argentine statistics",
+    "chunk_id": 8
+  },
+  {
+    "subject": "The commander of the fortress",
+    "predicate": "was a man of fifty",
+    "object": "robust, with a military air",
+    "chunk_id": 8
+  },
+  {
+    "subject": "The commander",
+    "predicate": "had",
+    "object": "thick whiskers, prominent cheek-bones, gray hair, and commanding look",
+    "chunk_id": 8
+  },
+  {
+    "subject": "Thalcave",
+    "predicate": "addressed",
+    "object": "him, introducing Lord Glenarvan and his companions",
+    "chunk_id": 8
+  },
+  {
+    "subject": "The commander",
+    "predicate": "unceremoniously seized",
+    "object": "his hand, and said, in a joyous tone, in his own language,-- 'A Frenchman?'",
+    "chunk_id": 8
+  },
+  {
+    "subject": "Paganel",
+    "predicate": "replied",
+    "object": "'Yes, a Frenchman,'",
+    "chunk_id": 8
+  },
+  {
+    "subject": "The commander",
+    "predicate": "had left France a long time before",
+    "object": "and the native language was no longer perfectly familiar to him",
+    "chunk_id": 8
+  },
+  {
+    "subject": "Sergeant Manuel",
+    "predicate": "was naturalized",
+    "object": "joined the Argentine army",
+    "chunk_id": 8
+  },
+  {
+    "subject": "Pepe",
+    "predicate": "was only seven years old",
+    "object": "and is already biting his cartridge!",
+    "chunk_id": 8
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "conceiving a new hope",
+    "object": "after this formal response, had nothing more to do at Fort Independence",
+    "chunk_id": 8
+  },
+  {
+    "subject": "Men",
+    "predicate": "were",
+    "object": "overwhelmed by a wave",
+    "chunk_id": 9
+  },
+  {
+    "subject": "The wave",
+    "predicate": "was",
+    "object": "40 feet high",
+    "chunk_id": 9
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "supported",
+    "object": "Paganel with one arm",
+    "chunk_id": 9
+  },
+  {
+    "subject": "Paganel",
+    "predicate": "swam",
+    "object": "with the other arm",
+    "chunk_id": 9
+  },
+  {
+    "subject": "The major",
+    "predicate": "advanced",
+    "object": "taking a regular stroke",
+    "chunk_id": 9
+  },
+  {
+    "subject": "Sailors",
+    "predicate": "worked their way along",
+    "object": "like porpoises",
+    "chunk_id": 9
+  },
+  {
+    "subject": "Robert",
+    "predicate": "clung to Thaouka's mane",
+    "object": "and was drawn along",
+    "chunk_id": 9
+  },
+  {
+    "subject": "Thaouka",
+    "predicate": "proudly cut the waters",
+    "object": "instinctively on a line with the tree",
+    "chunk_id": 9
+  },
+  {
+    "subject": "The party",
+    "predicate": "reached the tree",
+    "object": "It was fortunate",
+    "chunk_id": 9
+  },
+  {
+    "subject": "Water",
+    "predicate": "was up to the top of the trunk",
+    "object": "where the main branches grew",
+    "chunk_id": 9
+  },
+  {
+    "subject": "Thalcave",
+    "predicate": "left his horse",
+    "object": "and lifted Robert",
+    "chunk_id": 9
+  },
+  {
+    "subject": "Thaouka",
+    "predicate": "disappeared forever",
+    "object": "after being carried away by the current",
+    "chunk_id": 9
+  },
+  {
+    "subject": "The tree",
+    "predicate": "resembled a walnut-tree",
+    "object": "It had the same shining foliage and rounded form",
+    "chunk_id": 9
+  },
+  {
+    "subject": "The tree",
+    "predicate": "was the 'ombu'",
+    "object": "It was met with only on the Argentine Plains",
+    "chunk_id": 9
+  },
+  {
+    "subject": "The ombu",
+    "predicate": "measured one hundred feet in height",
+    "object": "and might have covered with its shade a circumference of three hundred and sixty feet",
+    "chunk_id": 9
+  },
+  {
+    "subject": "The tree",
+    "predicate": "had an enormous, twisted trunk",
+    "object": "and was confined to the earth not only by its great roots, but also by strong shoots which held it most tenaciously",
+    "chunk_id": 9
+  },
+  {
+    "subject": "The tree",
+    "predicate": "offered an asylum",
+    "object": "to Glenarvan's little party",
+    "chunk_id": 9
+  },
+  {
+    "subject": "Young prince",
+    "predicate": "was",
+    "object": "in search of a talisman",
+    "chunk_id": 10
+  },
+  {
+    "subject": "Prince",
+    "predicate": "visited",
+    "object": "capitals of the earth",
+    "chunk_id": 10
+  },
+  {
+    "subject": "Prince",
+    "predicate": "tried",
+    "object": "shirts of kings, emperors, princes, and nobles",
+    "chunk_id": 10
+  },
+  {
+    "subject": "Prince",
+    "predicate": "tried",
+    "object": "shirts of artists, warriors, and merchants",
+    "chunk_id": 10
+  },
+  {
+    "subject": "Prince",
+    "predicate": "found",
+    "object": "no happiness",
+    "chunk_id": 10
+  },
+  {
+    "subject": "Honest laborer",
+    "predicate": "was",
+    "object": "joyously singing as he ploughed",
+    "chunk_id": 10
+  },
+  {
+    "subject": "Laborer",
+    "predicate": "possessed",
+    "object": "happiness",
+    "chunk_id": 10
+  },
+  {
+    "subject": "Prince",
+    "predicate": "approached",
+    "object": "laborer",
+    "chunk_id": 10
+  },
+  {
+    "subject": "Prince",
+    "predicate": "asked",
+    "object": "laborer if he was happy",
+    "chunk_id": 10
+  },
+  {
+    "subject": "Laborer",
+    "predicate": "replied",
+    "object": "yes",
+    "chunk_id": 10
+  },
+  {
+    "subject": "Laborer",
+    "predicate": "would not change his lot",
+    "object": "for that of a king",
+    "chunk_id": 10
+  },
+  {
+    "subject": "Glenarvan, Robert, and Paganel",
+    "predicate": "climbed",
+    "object": "to the observatory",
+    "chunk_id": 10
+  },
+  {
+    "subject": "They",
+    "predicate": "examined",
+    "object": "watery expanse",
+    "chunk_id": 10
+  },
+  {
+    "subject": "Storm",
+    "predicate": "invaded",
+    "object": "entire vault of the sky",
+    "chunk_id": 10
+  },
+  {
+    "subject": "Creatures",
+    "predicate": "felt",
+    "object": "strong electric current in the atmosphere",
+    "chunk_id": 10
+  },
+  {
+    "subject": "Glenarvan, Paganel, and Robert",
+    "predicate": "were sensibly affected by",
+    "object": "electric currents",
+    "chunk_id": 10
+  },
+  {
+    "subject": "Paganel",
+    "predicate": "said",
+    "object": "they shall have a storm",
+    "chunk_id": 10
+  },
+  {
+    "subject": "Robert",
+    "predicate": "asked Glenarvan",
+    "object": "if he was afraid of thunder",
+    "chunk_id": 10
+  },
+  {
+    "subject": "Paganel",
+    "predicate": "continued",
+    "object": "the storm is now not far distant.",
+    "chunk_id": 10
+  },
+  {
+    "subject": "Paganel",
+    "predicate": "said",
+    "object": "it will be violent",
+    "chunk_id": 10
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "said",
+    "object": "he was not troubled by the storm but the torrents of rain with which it will be accompanied",
+    "chunk_id": 10
+  },
+  {
+    "subject": "Paganel",
+    "predicate": "briskly replied",
+    "object": "philosophy does not prevent you from getting wet.",
+    "chunk_id": 10
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "said",
+    "object": "let us join our friends and persuade them to envelop us with their philosophy and their ponchos as closely as possible, and especially to lay in a stock of patience, for we shall need it.",
+    "chunk_id": 10
+  },
+  {
+    "subject": "Insects",
+    "predicate": "threw out flashes at two points situated in front of its sheath",
+    "object": "luminous objects",
+    "chunk_id": 10
+  },
+  {
+    "subject": "Paganel",
+    "predicate": "brought it close to his watch",
+    "object": "it was ten o'clock",
+    "chunk_id": 10
+  },
+  {
+    "subject": "Young girl",
+    "predicate": "despaired",
+    "object": "at one time",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Young girl",
+    "predicate": "thought",
+    "object": "she saw her father",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Captain Mangles",
+    "predicate": "stood beside",
+    "object": "young girl",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Captain Mangles",
+    "predicate": "could not discern",
+    "object": "captain",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Young girl",
+    "predicate": "murmured",
+    "object": "her father is coming",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Boat",
+    "predicate": "gradually drew near",
+    "object": "ship",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Illusion",
+    "predicate": "vanished",
+    "object": "not only Lady Helena and the captain",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Mary Grant",
+    "predicate": "lost all hope",
+    "object": "after boat drew near",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "uttered his assuring words",
+    "object": "time for hope to be lost",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "made known",
+    "object": "principal incidents of the journey",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "praised",
+    "object": "Robert",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Robert",
+    "predicate": "had a right to be proud",
+    "object": "his courage, devotion, and dangers overcome",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Lady Helena and Mary Grant",
+    "predicate": "endeavored to count",
+    "object": "those who were returning",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Captain Mangles",
+    "predicate": "said",
+    "object": "You need not blush, Robert",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Captain Mangles",
+    "predicate": "stretched out his arms",
+    "object": "towards Mary's brother",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Lady Helena and the cabin",
+    "predicate": "repaired to",
+    "object": "shave himself",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Paganel",
+    "predicate": "flitted hither and thither",
+    "object": "like a bee",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Paganel",
+    "predicate": "wished to embrace",
+    "object": "all on board the Duncan",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Breakfast",
+    "predicate": "cried Paganel",
+    "object": "after announcement",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Olbinett",
+    "predicate": "greatly embarrassed",
+    "object": "Paganel's word",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "uttered his assuring words",
+    "object": "after first embraces",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Engineer",
+    "predicate": "given orders to keep up steam",
+    "object": "start at the first signal",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Major and travelers",
+    "predicate": "seated themselves at the table",
+    "object": "after rapid toilette",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Mr Olbinett's repast",
+    "predicate": "was declared excellent",
+    "object": "by passengers",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Paganel",
+    "predicate": "called twice for every dish",
+    "object": "through absent-mindedness",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Lady Helena",
+    "predicate": "inquired if Paganel had occasionally shown his habitual failing",
+    "object": "after word 'absent-mindedness'",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Major and Lord Glenarvan",
+    "predicate": "looked at each other with a smile",
+    "object": "As for Paganel",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Paganel",
+    "predicate": "laughed heartily",
+    "object": "and promised 'upon his honor' not to commit a single blunder during the entire voyage",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Paganel",
+    "predicate": "told the story of his mistake in the study of Spanish",
+    "object": "In conclusion",
+    "chunk_id": 11
+  },
+  {
+    "subject": "MacNabb",
+    "predicate": "complimented Paganel",
+    "object": "My sincere compliments!",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Captain Mangles",
+    "predicate": "told the story of his voyage",
+    "object": "after Captain Mangles told his story",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Mary Grant",
+    "predicate": "gazing at Lady Helena",
+    "object": "and perhaps also at the young captain",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Robert",
+    "predicate": "cried",
+    "object": "My sister loves you, Mr Captain",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Captain Mangles",
+    "predicate": "a little confused by Robert's words",
+    "object": "which also brought a slight blush to the face of the young girl",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Conversation",
+    "predicate": "changed to a less embarrassing subject",
+    "object": "the captain added",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Captain Mangles",
+    "predicate": "added",
+    "object": "Since I have related the Duncan's voyage, will not your lordship give us a few particulars of your travels, and the exploits of our young hero?",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "hastened to satisfy their curiosity",
+    "object": "He told, word for word, all about their journey",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "explained that the shipwreck had not taken place on the shores either of the Pacific or the Atlantic",
+    "object": "and that, consequently, the document had been wrongly interpreted so far as Patagonia was concerned",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Paganel",
+    "predicate": "asked to explain the French document",
+    "object": "which he did to the satisfaction of every one",
+    "chunk_id": 11
+  },
+  {
+    "subject": "MacNabb",
+    "predicate": "asked permission to make a single remark",
+    "object": "Before the order was given",
+    "chunk_id": 11
+  },
+  {
+    "subject": "MacNabb",
+    "predicate": "desired to submit the arguments of Paganel to a final examination",
+    "object": "that their validity may be incontestable",
+    "chunk_id": 11
+  },
+  {
+    "subject": "Captain Mangles",
+    "predicate": "was",
+    "object": "lost at sea",
+    "chunk_id": 12
+  },
+  {
+    "subject": "The crew",
+    "predicate": "understood",
+    "object": "the captain's instructions",
+    "chunk_id": 12
+  },
+  {
+    "subject": "The sea",
+    "predicate": "can often be appeased by",
+    "object": "oil",
+    "chunk_id": 12
+  },
+  {
+    "subject": "The barrels of seal-oil",
+    "predicate": "were hoisted",
+    "object": "into the forecastle",
+    "chunk_id": 12
+  },
+  {
+    "subject": "The crew",
+    "predicate": "stove in",
+    "object": "the barrels with a blow of the hatchet",
+    "chunk_id": 12
+  },
+  {
+    "subject": "The oil",
+    "predicate": "streamed",
+    "object": "from the sides of the barrels",
+    "chunk_id": 12
+  },
+  {
+    "subject": "The oil",
+    "predicate": "leveled",
+    "object": "the foaming surface of the sea",
+    "chunk_id": 12
+  },
+  {
+    "subject": "The Duncan",
+    "predicate": "sailed on calm waters",
+    "object": "beyond the terrible sand-bars",
+    "chunk_id": 12
+  },
+  {
+    "subject": "Captain Mangles",
+    "predicate": "moored the vessel",
+    "object": "in five fathoms of water",
+    "chunk_id": 12
+  },
+  {
+    "subject": "The bottom",
+    "predicate": "was good",
+    "object": "a hard gravel",
+    "chunk_id": 12
+  },
+  {
+    "subject": "The Duncan",
+    "predicate": "was in a sort of creek",
+    "object": "sheltered by a high promontory",
+    "chunk_id": 12
+  },
+  {
+    "subject": "Lord Glenarvan",
+    "predicate": "shook the hand of",
+    "object": "the young captain",
+    "chunk_id": 12
+  },
+  {
+    "subject": "Glenarvan and the captain",
+    "predicate": "resolved that",
+    "object": "the Duncan should follow the western shore",
+    "chunk_id": 12
+  },
+  {
+    "subject": "Harry Grant and his companions",
+    "predicate": "were taken prisoners",
+    "object": "the moment the waves cast them ashore",
+    "chunk_id": 12
+  },
+  {
+    "subject": "Paganel's supposition",
+    "predicate": "failed",
+    "object": "in Australia",
+    "chunk_id": 12
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "adopted",
+    "object": "a plan",
+    "chunk_id": 13
+  },
+  {
+    "subject": "Harry Grant",
+    "predicate": "seemed",
+    "object": "to have become undeniable",
+    "chunk_id": 13
+  },
+  {
+    "subject": "Ayrton",
+    "predicate": "consented",
+    "object": "to join the travelers",
+    "chunk_id": 13
+  },
+  {
+    "subject": "Captain Mangles",
+    "predicate": "accompanied",
+    "object": "the expedition",
+    "chunk_id": 13
+  },
+  {
+    "subject": "The vehicle",
+    "predicate": "was",
+    "object": "a cart twenty feet long",
+    "chunk_id": 13
+  },
+  {
+    "subject": "Lord Glenarvan",
+    "predicate": "invited",
+    "object": "his visitors to dinner",
+    "chunk_id": 13
+  },
+  {
+    "subject": "Ayrton",
+    "predicate": "examined",
+    "object": "the yacht from a sailor's point of view",
+    "chunk_id": 13
+  },
+  {
+    "subject": "Ayrton",
+    "predicate": "said",
+    "object": "The Duncan can easily make fifteen knots an hour at full speed",
+    "chunk_id": 13
+  },
+  {
+    "subject": "Captain Mangles",
+    "predicate": "interposed",
+    "object": "17 knots",
+    "chunk_id": 13
+  },
+  {
+    "subject": "Ayrton",
+    "predicate": "cried",
+    "object": "Seventeen!",
+    "chunk_id": 13
+  },
+  {
+    "subject": "Ayrton",
+    "predicate": "said",
+    "object": "Not even in sailing",
+    "chunk_id": 13
+  },
+  {
+    "subject": "Ayrton",
+    "predicate": "gave",
+    "object": "only a secondary attention to these costly luxuries",
+    "chunk_id": 13
+  },
+  {
+    "subject": "O'Moore",
+    "predicate": "was",
+    "object": "amazed",
+    "chunk_id": 13
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "invited",
+    "object": "his visitors to dinner",
+    "chunk_id": 13
+  },
+  {
+    "subject": "dinner",
+    "predicate": "was",
+    "object": "ready",
+    "chunk_id": 13
+  },
+  {
+    "subject": "Lady Helena",
+    "predicate": "invited",
+    "object": "horsemen",
+    "chunk_id": 14
+  },
+  {
+    "subject": "Captain Mangles",
+    "predicate": "was",
+    "object": "included in invitations",
+    "chunk_id": 14
+  },
+  {
+    "subject": "Parlor",
+    "predicate": "was",
+    "object": "small",
+    "chunk_id": 14
+  },
+  {
+    "subject": "Each horseman",
+    "predicate": "relieved from",
+    "object": "fatigue of horseback riding",
+    "chunk_id": 14
+  },
+  {
+    "subject": "Lady Helena",
+    "predicate": "performed",
+    "object": "honors of her movable mansion",
+    "chunk_id": 14
+  },
+  {
+    "subject": "Miss Mary",
+    "predicate": "assisted",
+    "object": "Lady Helena",
+    "chunk_id": 14
+  },
+  {
+    "subject": "Captain Mangles",
+    "predicate": "had",
+    "object": "sober conversation",
+    "chunk_id": 14
+  },
+  {
+    "subject": "Eleven o'clock",
+    "predicate": "they arrived at",
+    "object": "Carlsbrook",
+    "chunk_id": 14
+  },
+  {
+    "subject": "Carlsbrook",
+    "predicate": "was",
+    "object": "important municipality",
+    "chunk_id": 14
+  },
+  {
+    "subject": "Ayrton",
+    "predicate": "thought it best to pass by the city without",
+    "object": "entering",
+    "chunk_id": 14
+  },
+  {
+    "subject": "Ayrton",
+    "predicate": "directed his cart",
+    "object": "thither",
+    "chunk_id": 14
+  },
+  {
+    "subject": "Pianist",
+    "predicate": "accompanied",
+    "object": "vocalist",
+    "chunk_id": 15
+  },
+  {
+    "subject": "Geographer",
+    "predicate": "listened",
+    "object": "incredulously",
+    "chunk_id": 15
+  },
+  {
+    "subject": "Paganel",
+    "predicate": "did not lie down",
+    "object": "but guarded the encampment",
+    "chunk_id": 15
+  },
+  {
+    "subject": "Geographer",
+    "predicate": "reserved",
+    "object": "account of incident for Glenarvan",
+    "chunk_id": 15
+  },
+  {
+    "subject": "Wilson",
+    "predicate": "came to relieve",
+    "object": "geographer",
+    "chunk_id": 15
+  },
+  {
+    "subject": "Party",
+    "predicate": "were awakened by",
+    "object": "unexpected bayings",
+    "chunk_id": 15
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "arose",
+    "object": "Two magnificent pointers were gamboling",
+    "chunk_id": 15
+  },
+  {
+    "subject": "Dogs",
+    "predicate": "disappeared",
+    "object": "among the trees",
+    "chunk_id": 15
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "said",
+    "object": "There must be a station in this desert",
+    "chunk_id": 15
+  },
+  {
+    "subject": "Two men",
+    "predicate": "appeared",
+    "object": "in hunting costume",
+    "chunk_id": 15
+  },
+  {
+    "subject": "Men",
+    "predicate": "stopped at sight of",
+    "object": "little party, encamped in gypsy-like fashion",
+    "chunk_id": 15
+  },
+  {
+    "subject": "Ladies",
+    "predicate": "alighting from the cart",
+    "object": "were perceived by men",
+    "chunk_id": 15
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "introduced himself and party",
+    "object": "giving name and rank of each member",
+    "chunk_id": 15
+  },
+  {
+    "subject": "Young men",
+    "predicate": "said",
+    "object": "My lord, will your ladies, your companions, and yourself do us the honor to accompany us to our house?",
+    "chunk_id": 15
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "inquired",
+    "object": "whom I have the honor of addressing?",
+    "chunk_id": 15
+  },
+  {
+    "subject": "Michael Patterson",
+    "predicate": "replied",
+    "object": "Michael and Alexander Patterson, proprietors of Hottam Station",
+    "chunk_id": 15
+  },
+  {
+    "subject": "Paganel",
+    "predicate": "addressed Michael Patterson",
+    "object": "Sir, should I be too inquisitive were I to ask if it was you who sang that divine air of Mozart last night?",
+    "chunk_id": 15
+  },
+  {
+    "subject": "Michael Patterson",
+    "predicate": "replied",
+    "object": "It was I, sir; and my brother accompanied me.",
+    "chunk_id": 15
+  },
+  {
+    "subject": "Travelers",
+    "predicate": "at once betook themselves on foot to Hottam Station",
+    "object": "under the guidance of the two young men",
+    "chunk_id": 15
+  },
+  {
+    "subject": "Hottam Station",
+    "predicate": "was a magnificent establishment",
+    "object": "characterized by the perfect order of an English park",
+    "chunk_id": 15
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "listened with profound interest",
+    "object": "to the young men's story",
+    "chunk_id": 15
+  },
+  {
+    "subject": "House of Hottam Station",
+    "predicate": "was a charming house of wood and brick",
+    "object": "surrounded by clusters of plants",
+    "chunk_id": 15
+  },
+  {
+    "subject": "Windows",
+    "predicate": "were shaded by brilliant-colored awnings",
+    "object": "which at a distance looked almost like masses of flowers",
+    "chunk_id": 15
+  },
+  {
+    "subject": "Lawn and shrubbery round about",
+    "predicate": "stood bronze candelabra",
+    "object": "supporting elegant lamps with glass globes",
+    "chunk_id": 15
+  },
+  {
+    "subject": "Garden",
+    "predicate": "was illumined with a beauteous light",
+    "object": "No farm-hands, stables, or outhouses were to be seen",
+    "chunk_id": 15
+  },
+  {
+    "subject": "Travelers",
+    "predicate": "were seated at a bountiful table",
+    "object": "The quality of the viands and the wines was unexceptionable",
+    "chunk_id": 15
+  },
+  {
+    "subject": "Sun",
+    "predicate": "failed",
+    "object": "to penetrate the thick veil of clouds",
+    "chunk_id": 16
+  },
+  {
+    "subject": "Ground",
+    "predicate": "covered",
+    "object": "Large pools of muddy, yellowish water",
+    "chunk_id": 16
+  },
+  {
+    "subject": "Vapor",
+    "predicate": "issued",
+    "object": "from the water-soaked earth",
+    "chunk_id": 16
+  },
+  {
+    "subject": "Atmosphere",
+    "predicate": "was saturated",
+    "object": "with a sickly moisture",
+    "chunk_id": 16
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "turned",
+    "object": "his attention to the cart",
+    "chunk_id": 16
+  },
+  {
+    "subject": "Cart",
+    "predicate": "was imbedded",
+    "object": "fast in the midst of a deep hollow of sticky clay",
+    "chunk_id": 16
+  },
+  {
+    "subject": "Fore wheels",
+    "predicate": "were almost entirely out of sight",
+    "object": "and the hind ones were buried up to the hubs",
+    "chunk_id": 16
+  },
+  {
+    "subject": "Captain Mangles",
+    "predicate": "said",
+    "object": "We must make haste",
+    "chunk_id": 16
+  },
+  {
+    "subject": "Clay",
+    "predicate": "would be a very difficult matter to pull out",
+    "object": "the heavy vehicle",
+    "chunk_id": 16
+  },
+  {
+    "subject": "Glenarvan, the two sailors, the captain, and Ayrton",
+    "predicate": "entered",
+    "object": "the wood",
+    "chunk_id": 16
+  },
+  {
+    "subject": "Animals",
+    "predicate": "had passed the night",
+    "object": "in the wood",
+    "chunk_id": 16
+  },
+  {
+    "subject": "Ayrton",
+    "predicate": "was astonished",
+    "object": "there was no trace of the horses and oxen",
+    "chunk_id": 16
+  },
+  {
+    "subject": "Glenarvan, Mulready, and Ayrton",
+    "predicate": "searched for them",
+    "object": "in the wood",
+    "chunk_id": 16
+  },
+  {
+    "subject": "Captain Mangles",
+    "predicate": "forced his way between the tall tufts of the gastrolobium",
+    "object": "which were high enough to conceal a whole herd",
+    "chunk_id": 16
+  },
+  {
+    "subject": "Lord Glenarvan",
+    "predicate": "said",
+    "object": "We can do nothing Ayrton, bring the ox and horse that are left They must extricate us from the difficulty.",
+    "chunk_id": 16
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "said",
+    "object": "Let us return to camp, for there must be anxiety at our long absence.",
+    "chunk_id": 16
+  },
+  {
+    "subject": "Our position being determined",
+    "predicate": "what is it best to do?",
+    "object": "asked Glenarvan",
+    "chunk_id": 16
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "owned",
+    "object": "the yacht The Duncan",
+    "chunk_id": 17
+  },
+  {
+    "subject": "John",
+    "predicate": "was",
+    "object": "a sailor",
+    "chunk_id": 17
+  },
+  {
+    "subject": "Lord Glenarvan",
+    "predicate": "spoke",
+    "object": "to John",
+    "chunk_id": 17
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "said",
+    "object": "assistance is needed",
+    "chunk_id": 17
+  },
+  {
+    "subject": "Twofold Bay",
+    "predicate": "was",
+    "object": "the destination",
+    "chunk_id": 17
+  },
+  {
+    "subject": "Melbourne",
+    "predicate": "was",
+    "object": "another destination",
+    "chunk_id": 17
+  },
+  {
+    "subject": "One horse",
+    "predicate": "was",
+    "object": "left",
+    "chunk_id": 17
+  },
+  {
+    "subject": "Lord Glenarvan",
+    "predicate": "gave",
+    "object": "the horse to John",
+    "chunk_id": 17
+  },
+  {
+    "subject": "John",
+    "predicate": "promised",
+    "object": "to return in six days",
+    "chunk_id": 17
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "said",
+    "object": "it is a perilous venture",
+    "chunk_id": 17
+  },
+  {
+    "subject": "Ben Joyce's accomplices",
+    "predicate": "might guard",
+    "object": "the roads",
+    "chunk_id": 17
+  },
+  {
+    "subject": "Ayrton",
+    "predicate": "asked",
+    "object": "eight days' absence",
+    "chunk_id": 17
+  },
+  {
+    "subject": "Lord Glenarvan",
+    "predicate": "believed",
+    "object": "the situation cannot be prolonged",
+    "chunk_id": 17
+  },
+  {
+    "subject": "Paganel",
+    "predicate": "suggested",
+    "object": "Captain Mangles should not go",
+    "chunk_id": 17
+  },
+  {
+    "subject": "Captain Mangles",
+    "predicate": "refused",
+    "object": "to expose himself",
+    "chunk_id": 17
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "asked",
+    "object": "Paganel to write a letter",
+    "chunk_id": 17
+  },
+  {
+    "subject": "Paganel",
+    "predicate": "wrote",
+    "object": "instructions for Tom Austin",
+    "chunk_id": 17
+  },
+  {
+    "subject": "Tom Austin",
+    "predicate": "was",
+    "object": "the mate of the yacht Duncan",
+    "chunk_id": 17
+  },
+  {
+    "subject": "Glenarvan's name",
+    "predicate": "was added",
+    "object": "to others in a drawing by lot",
+    "chunk_id": 17
+  },
+  {
+    "subject": "Mulready",
+    "predicate": "drew",
+    "object": "the lot",
+    "chunk_id": 17
+  },
+  {
+    "subject": "Lady Helena",
+    "predicate": "was informed",
+    "object": "of the decision to send a messenger to Melbourne",
+    "chunk_id": 17
+  },
+  {
+    "subject": "Wilson",
+    "predicate": "took the precaution",
+    "object": "to change the tell-tale shoe",
+    "chunk_id": 17
+  },
+  {
+    "subject": "Convicts",
+    "predicate": "could not track Mulready",
+    "object": "unless mounted",
+    "chunk_id": 17
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "returned",
+    "object": "to the river",
+    "chunk_id": 18
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "contrived",
+    "object": "a plan of crossing the river",
+    "chunk_id": 18
+  },
+  {
+    "subject": "The river",
+    "predicate": "was impassable",
+    "object": "due to lava-like conditions",
+    "chunk_id": 18
+  },
+  {
+    "subject": "Lady Helena",
+    "predicate": "provided",
+    "object": "care for Mulready",
+    "chunk_id": 18
+  },
+  {
+    "subject": "Mulready",
+    "predicate": "felt",
+    "object": "he was returning to life",
+    "chunk_id": 18
+  },
+  {
+    "subject": "MacNabb",
+    "predicate": "affirmed",
+    "object": "no vital organ was injured for Mulready",
+    "chunk_id": 18
+  },
+  {
+    "subject": "Lady Helena",
+    "predicate": "insisted",
+    "object": "Mulready occupy her end of the cart",
+    "chunk_id": 18
+  },
+  {
+    "subject": "Mulready",
+    "predicate": "felt",
+    "object": "great honor",
+    "chunk_id": 18
+  },
+  {
+    "subject": "Mulready's condition",
+    "predicate": "might delay Glenarvan",
+    "object": "according to Mulready",
+    "chunk_id": 18
+  },
+  {
+    "subject": "Wilson",
+    "predicate": "was promised",
+    "object": "to leave Mulready at the camp",
+    "chunk_id": 18
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "despaired",
+    "object": "upon seeing himself detained",
+    "chunk_id": 18
+  },
+  {
+    "subject": "Ben Joyce",
+    "predicate": "was going on board the yacht",
+    "object": "when the Duncan was weighing anchor",
+    "chunk_id": 18
+  },
+  {
+    "subject": "Captain Mangles",
+    "predicate": "constructed",
+    "object": "a canoe",
+    "chunk_id": 18
+  },
+  {
+    "subject": "The canoe",
+    "predicate": "was made of large pieces of gum-tree bark",
+    "object": "and wooden cross-bars",
+    "chunk_id": 18
+  },
+  {
+    "subject": "Captain Mangles and the sailor",
+    "predicate": "tried",
+    "object": "the canoe",
+    "chunk_id": 18
+  },
+  {
+    "subject": "The canoe",
+    "predicate": "capsized",
+    "object": "narrowly escaping with their lives",
+    "chunk_id": 18
+  },
+  {
+    "subject": "Captain Mangles and Wilson",
+    "predicate": "had not advanced ten yards into the river",
+    "object": "when it was swollen by rains and melting snows",
+    "chunk_id": 18
+  },
+  {
+    "subject": "The river",
+    "predicate": "was a mile in breadth",
+    "object": "due to the swollen conditions",
+    "chunk_id": 18
+  },
+  {
+    "subject": "The major and Glenarvan",
+    "predicate": "went five miles upstream",
+    "object": "without finding a practicable ford",
+    "chunk_id": 18
+  },
+  {
+    "subject": "Everywhere was the same impetuosity",
+    "predicate": "the same tumultuous rush of water",
+    "object": "on the southern slopes of the mountains",
+    "chunk_id": 18
+  },
+  {
+    "subject": "Five days had passed since Ben Joyce's departure",
+    "predicate": "when the yacht was probably at the coast",
+    "object": "in the hands of convicts",
+    "chunk_id": 18
+  },
+  {
+    "subject": "Paganel perceived",
+    "predicate": "that the waters were beginning to subside",
+    "object": "on the morning of the third day",
+    "chunk_id": 18
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "resolved to start without delay",
+    "object": "after Paganel's observations",
+    "chunk_id": 18
+  },
+  {
+    "subject": "Captain Mangles and Wilson",
+    "predicate": "occupied themselves in constructing a raft",
+    "object": "of large dimensions",
+    "chunk_id": 18
+  },
+  {
+    "subject": "The raft was moored to the bank",
+    "predicate": "Captain Mangles had arranged on the starboard side",
+    "object": "a kind of oar to sustain the raft against the current, and prevent its drifting",
+    "chunk_id": 18
+  },
+  {
+    "subject": "The raft was drawn into the eddies",
+    "predicate": "and turned round and round",
+    "object": "so that neither oar nor rudder could keep it in a straight course",
+    "chunk_id": 18
+  },
+  {
+    "subject": "In this way they approached nearer the left bank",
+    "predicate": "and were only a few yards distant",
+    "object": "when Wilson's oar broke",
+    "chunk_id": 18
+  },
+  {
+    "subject": "Glenarvan wished to be the first to bear the sailor",
+    "predicate": "and, seizing one end of the litter and Wilson the other",
+    "object": "they started",
+    "chunk_id": 18
+  },
+  {
+    "subject": "Fortunately, Robert found a nest of bustards",
+    "predicate": "containing a dozen large eggs",
+    "object": "which Olbinett cooked in the hot ashes",
+    "chunk_id": 18
+  },
+  {
+    "subject": "The courageous ladies, however, did not complain",
+    "predicate": "but valiantly advanced",
+    "object": "setting the example, and encouraging each other by a word or a look",
+    "chunk_id": 18
+  },
+  {
+    "subject": "A fine and penetrating rain had been falling for several hours",
+    "predicate": "and all shelter would have failed",
+    "object": "if Captain Mangles had not fortunately discovered a ruined and abandoned sawyer's hut",
+    "chunk_id": 18
+  },
+  {
+    "subject": "The passengers",
+    "predicate": "found",
+    "object": "their situation very uncomfortable",
+    "chunk_id": 19
+  },
+  {
+    "subject": "The vessel",
+    "predicate": "lost sight of",
+    "object": "the shores of Australia",
+    "chunk_id": 19
+  },
+  {
+    "subject": "Seven canoes of the islanders",
+    "predicate": "attacked",
+    "object": "the brig",
+    "chunk_id": 19
+  },
+  {
+    "subject": "Paganel",
+    "predicate": "told",
+    "object": "about New Zealand's discovery and colonization",
+    "chunk_id": 19
+  },
+  {
+    "subject": "Abel Tasman",
+    "predicate": "discovered",
+    "object": "New Zealand in 1642",
+    "chunk_id": 19
+  },
+  {
+    "subject": "Captain Cook",
+    "predicate": "landed",
+    "object": "on the shores of New Zealand",
+    "chunk_id": 19
+  },
+  {
+    "subject": "Captain Marion",
+    "predicate": "died",
+    "object": "at the hands of the Maoris",
+    "chunk_id": 19
+  },
+  {
+    "subject": "Will Halley",
+    "predicate": "did not crowd on sail",
+    "object": "to avoid snapping the masts",
+    "chunk_id": 19
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "was seeking",
+    "object": "his yacht, the Duncan",
+    "chunk_id": 19
+  },
+  {
+    "subject": "Captain Mangles",
+    "predicate": "was right",
+    "object": "about encountering the Duncan being fatal to the Macquarie",
+    "chunk_id": 19
+  },
+  {
+    "subject": "Captain",
+    "predicate": "observed",
+    "object": "wind changing from southwest to northwest",
+    "chunk_id": 20
+  },
+  {
+    "subject": "Sailor",
+    "predicate": "informed",
+    "object": "Glenarvan of wind indications",
+    "chunk_id": 20
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "yielded",
+    "object": "work suspension",
+    "chunk_id": 20
+  },
+  {
+    "subject": "The crew",
+    "predicate": "summoned",
+    "object": "nine o'clock",
+    "chunk_id": 20
+  },
+  {
+    "subject": "Time",
+    "predicate": "elapsed",
+    "object": "four hours before high water",
+    "chunk_id": 20
+  },
+  {
+    "subject": "Laborers",
+    "predicate": "renewed efforts",
+    "object": "very good success",
+    "chunk_id": 20
+  },
+  {
+    "subject": "Tide",
+    "predicate": "rose",
+    "object": "ripple surface of the sea",
+    "chunk_id": 20
+  },
+  {
+    "subject": "Captain",
+    "predicate": "proposed",
+    "object": "final attempt",
+    "chunk_id": 20
+  },
+  {
+    "subject": "Main-sails",
+    "predicate": "set",
+    "object": "bent with wind force",
+    "chunk_id": 20
+  },
+  {
+    "subject": "Cables",
+    "predicate": "held fast",
+    "object": "did not drag",
+    "chunk_id": 20
+  },
+  {
+    "subject": "Captain",
+    "predicate": "proposed",
+    "object": "abandon ship",
+    "chunk_id": 20
+  },
+  {
+    "subject": "Work",
+    "predicate": "begun",
+    "object": "construct a raft",
+    "chunk_id": 20
+  },
+  {
+    "subject": "Raft",
+    "predicate": "strong enough",
+    "object": "convey passengers",
+    "chunk_id": 20
+  },
+  {
+    "subject": "Paganel",
+    "predicate": "stated",
+    "object": "cruelty of New Zealanders",
+    "chunk_id": 20
+  },
+  {
+    "subject": "Captain Mangles",
+    "predicate": "felt the necessity",
+    "object": "leaving this vessel",
+    "chunk_id": 20
+  },
+  {
+    "subject": "Raft",
+    "predicate": "completed",
+    "object": "nine miles voyage",
+    "chunk_id": 20
+  },
+  {
+    "subject": "Maori tattooers",
+    "predicate": "used",
+    "object": "sharp albatross bone",
+    "chunk_id": 21
+  },
+  {
+    "subject": "Captain Grant",
+    "predicate": "had",
+    "object": "furrowed face five times",
+    "chunk_id": 21
+  },
+  {
+    "subject": "Lord Glenarvan",
+    "predicate": "was",
+    "object": "captured by natives",
+    "chunk_id": 21
+  },
+  {
+    "subject": "The travelers",
+    "predicate": "were",
+    "object": "surprised in sleep",
+    "chunk_id": 21
+  },
+  {
+    "subject": "Kai-Koumou",
+    "predicate": "is",
+    "object": "called a terrible name",
+    "chunk_id": 21
+  },
+  {
+    "subject": "Kai-Koumou",
+    "predicate": "lost",
+    "object": "his principal warriors",
+    "chunk_id": 21
+  },
+  {
+    "subject": "Glenarvan's companions",
+    "predicate": "shared",
+    "object": "his noble thoughts",
+    "chunk_id": 21
+  },
+  {
+    "subject": "The canoe",
+    "predicate": "was",
+    "object": "70 feet long and 5 broad",
+    "chunk_id": 21
+  },
+  {
+    "subject": "Kai-Koumou",
+    "predicate": "intended to",
+    "object": "exchange prisoners",
+    "chunk_id": 21
+  },
+  {
+    "subject": "Kai-Koumou",
+    "predicate": "also intended to",
+    "object": "kill prisoners",
+    "chunk_id": 21
+  },
+  {
+    "subject": "The canoe",
+    "predicate": "stopped at",
+    "object": "junction of a small river",
+    "chunk_id": 21
+  },
+  {
+    "subject": "Sixty warriors",
+    "predicate": "had assembled",
+    "object": "returning to mountain districts",
+    "chunk_id": 21
+  },
+  {
+    "subject": "A song arose from the canoes",
+    "predicate": "was",
+    "object": "the patriotic ode of the mysterious 'Pihé'",
+    "chunk_id": 21
+  },
+  {
+    "subject": "Captain Glenarvan",
+    "predicate": "was sentenced",
+    "object": "to die tomorrow at sunrise",
+    "chunk_id": 22
+  },
+  {
+    "subject": "Lady Helena",
+    "predicate": "raised",
+    "object": "towards heaven a look of thankfulness",
+    "chunk_id": 22
+  },
+  {
+    "subject": "Mary Grant",
+    "predicate": "raised",
+    "object": "towards heaven a look of thankfulness",
+    "chunk_id": 22
+  },
+  {
+    "subject": "Glenarvan's companions",
+    "predicate": "were sentenced",
+    "object": "to die tomorrow at sunrise",
+    "chunk_id": 22
+  },
+  {
+    "subject": "Kara-Tété",
+    "predicate": "was dead",
+    "object": "The English have shot him",
+    "chunk_id": 22
+  },
+  {
+    "subject": "Kara-Tété's wife",
+    "predicate": "died",
+    "object": "a violent blow with the 'méré'",
+    "chunk_id": 22
+  },
+  {
+    "subject": "Six unfortunates",
+    "predicate": "were brought before",
+    "object": "the corpse of their master and mistress",
+    "chunk_id": 22
+  },
+  {
+    "subject": "The tribe",
+    "predicate": "conducted",
+    "object": "the captives to the foot of an enormous koudi",
+    "chunk_id": 22
+  },
+  {
+    "subject": "Kai-Koumou",
+    "predicate": "approached",
+    "object": "Kara-Tété's wife",
+    "chunk_id": 22
+  },
+  {
+    "subject": "The funeral dance",
+    "predicate": "began",
+    "object": "Strong spirits, extracted from an indigenous plant, maddened the savages",
+    "chunk_id": 22
+  },
+  {
+    "subject": "The bodies of Kara-Tété and his wife",
+    "predicate": "were taken up",
+    "object": "and their limbs bent and gathered against the stomach",
+    "chunk_id": 22
+  },
+  {
+    "subject": "The place for the tomb",
+    "predicate": "was chosen",
+    "object": "outside of the fortification, about two miles distant",
+    "chunk_id": 22
+  },
+  {
+    "subject": "Food had been deposited",
+    "predicate": "in the inclosure",
+    "object": "together with the weapons and clothes of the deceased",
+    "chunk_id": 22
+  },
+  {
+    "subject": "The captives were led back",
+    "predicate": "to their prison",
+    "object": "They were not to leave it again until the summit of the Wahiti mountains should kindle with the first beams of the day",
+    "chunk_id": 22
+  },
+  {
+    "subject": "Glenarvan, taking his friends aside",
+    "predicate": "said",
+    "object": "We have no witnesse against death alone; it is torture, disgrace; and here are two women----",
+    "chunk_id": 22
+  },
+  {
+    "subject": "Captain Mangles",
+    "predicate": "pointed",
+    "object": "to a tomb",
+    "chunk_id": 23
+  },
+  {
+    "subject": "Robert",
+    "predicate": "was",
+    "object": "right about the tomb",
+    "chunk_id": 23
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "recognized",
+    "object": "the sepulchre of the Maori chief",
+    "chunk_id": 23
+  },
+  {
+    "subject": "Paganel",
+    "predicate": "was",
+    "object": "found in the tomb",
+    "chunk_id": 23
+  },
+  {
+    "subject": "Hihy",
+    "predicate": "commanded",
+    "object": "a group of Maoris",
+    "chunk_id": 23
+  },
+  {
+    "subject": "Hihy",
+    "predicate": "was",
+    "object": "not a bad man",
+    "chunk_id": 23
+  },
+  {
+    "subject": "Hope",
+    "predicate": "reanimated",
+    "object": "hearts of travelers",
+    "chunk_id": 24
+  },
+  {
+    "subject": "Travelers",
+    "predicate": "forgot",
+    "object": "their past trials",
+    "chunk_id": 24
+  },
+  {
+    "subject": "Travelers",
+    "predicate": "dreaded not",
+    "object": "the future",
+    "chunk_id": 24
+  },
+  {
+    "subject": "Travelers",
+    "predicate": "rejoiced in",
+    "object": "their present deliverance",
+    "chunk_id": 24
+  },
+  {
+    "subject": "Kai-Koumou",
+    "predicate": "was",
+    "object": "outwitted",
+    "chunk_id": 24
+  },
+  {
+    "subject": "Fugitives",
+    "predicate": "resolved",
+    "object": "to proceed eastward towards the Bay of Plenty",
+    "chunk_id": 24
+  },
+  {
+    "subject": "Bay of Plenty",
+    "predicate": "lay",
+    "object": "eastward",
+    "chunk_id": 24
+  },
+  {
+    "subject": "Travelers",
+    "predicate": "feared",
+    "object": "meeting the Maoris",
+    "chunk_id": 24
+  },
+  {
+    "subject": "Travelers",
+    "predicate": "determined",
+    "object": "to avoid them at all hazards",
+    "chunk_id": 24
+  },
+  {
+    "subject": "Eastern coast",
+    "predicate": "had",
+    "object": "hitherto escaped the ravages of the war and the depredations of the natives",
+    "chunk_id": 24
+  },
+  {
+    "subject": "Missions",
+    "predicate": "once reached",
+    "object": "they could rest there, and wait for some favorable opportunity of gaining Auckland",
+    "chunk_id": 24
+  },
+  {
+    "subject": "Maunganamu",
+    "predicate": "had",
+    "object": "a dangerous ridge that had been so obstinately guarded by the natives",
+    "chunk_id": 24
+  },
+  {
+    "subject": "Captain Mangles",
+    "predicate": "reached",
+    "object": "the dangerous ridge",
+    "chunk_id": 24
+  },
+  {
+    "subject": "Savages",
+    "predicate": "were",
+    "object": "no longer at the foot of the mountain",
+    "chunk_id": 24
+  },
+  {
+    "subject": "Paganel",
+    "predicate": "assumed the guidance",
+    "object": "of the little party",
+    "chunk_id": 24
+  },
+  {
+    "subject": "Travelers",
+    "predicate": "encountered",
+    "object": "very serious difficulties",
+    "chunk_id": 24
+  },
+  {
+    "subject": "Lord Glenarvan",
+    "predicate": "declared to Mary",
+    "object": "he would resume this undertaking, hitherto so unsuccessful",
+    "chunk_id": 24
+  },
+  {
+    "subject": "Ayrton",
+    "predicate": "knew",
+    "object": "where Captain Grant is",
+    "chunk_id": 25
+  },
+  {
+    "subject": "Ayrton",
+    "predicate": "refused",
+    "object": "to tell where Captain Grant is",
+    "chunk_id": 25
+  },
+  {
+    "subject": "Lord Glenarvan",
+    "predicate": "failed",
+    "object": "to overcome Ayrton's obstinacy",
+    "chunk_id": 25
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "proposed",
+    "object": "to sail for Talcahuana Bay",
+    "chunk_id": 25
+  },
+  {
+    "subject": "Glenarvan",
+    "predicate": "consulted",
+    "object": "his friends, and more especially Captain Mangles, on the subject of return",
+    "chunk_id": 25
+  },
+  {
+    "subject": "Lady Helena",
+    "predicate": "suggested",
+    "object": "an attempt, in her turn, to persuade Ayrton",
+    "chunk_id": 25
+  },
+  {
+    "subject": "Two ladies",
+    "predicate": "were closeted with the quartermaster for an hour",
+    "object": "but nothing resulted from this conference",
+    "chunk_id": 25
+  },
+  {
+    "subject": "Ayrton",
+    "predicate": "desires",
+    "object": "to see Lord Glenarvan alone",
+    "chunk_id": 25
+  },
+  {
+    "subject": "Ayrton",
+    "predicate": "proposed",
+    "object": "this is a matter of business that he is going to propose to Glenarvan",
+    "chunk_id": 25
+  },
+  {
+    "subject": "Ayrton",
+    "predicate": "requested",
+    "object": "the presence of Mr Paganel and Major MacNabb at the interview",
+    "chunk_id": 25
+  },
+  {
+    "subject": "The boy",
+    "predicate": "was taught",
+    "object": "by misfortune",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The boy",
+    "predicate": "divined",
+    "object": "the thoughts of his sister",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The boy",
+    "predicate": "took",
+    "object": "his sister's hand",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The boy",
+    "predicate": "said",
+    "object": "'We must never despair'",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The boy",
+    "predicate": "quoted",
+    "object": "'Courage compensates for everything in this world,'",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The boy",
+    "predicate": "labor",
+    "object": "for his sister",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The boy",
+    "predicate": "intended",
+    "object": "to labor for his sister",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The girl",
+    "predicate": "replied",
+    "object": "'Dear Robert!'",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The girl",
+    "predicate": "agitated",
+    "object": "her thoughts",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The girl",
+    "predicate": "asked",
+    "object": "'You will not be sorry, Mary?'",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The girl",
+    "predicate": "answered",
+    "object": "'Why should I be sorry, my child?'",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The girl",
+    "predicate": "asked",
+    "object": "'And you will let me do as I wish?'",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The girl",
+    "predicate": "anxiously asked",
+    "object": "'My sister, I shall be a sailor----!'",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The girl",
+    "predicate": "clasped",
+    "object": "her brother's hand",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The girl",
+    "predicate": "cried",
+    "object": "'And leave me?'",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The boy",
+    "predicate": "answered",
+    "object": "'Yes, sister, I shall be a sailor,'",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The boy",
+    "predicate": "likened",
+    "object": "himself to his father",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The boy",
+    "predicate": "promised",
+    "object": "to John that he will make him a thorough and efficient sailor",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The boy",
+    "predicate": "intended",
+    "object": "to seek their father together",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The girl",
+    "predicate": "was willing",
+    "object": "'Yes,' said Mary",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The girl",
+    "predicate": "feared",
+    "object": "separation",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The boy",
+    "predicate": "answered",
+    "object": "'You will not be alone, Mary,'",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The boy",
+    "predicate": "knew",
+    "object": "John has told him so",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The girl",
+    "predicate": "asked",
+    "object": "'But what will become of our house at Dundee?'",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The boy",
+    "predicate": "answered",
+    "object": "They will keep it",
+    "chunk_id": 26
+  },
+  {
+    "subject": "John and Lord Glenarvan",
+    "predicate": "had arranged",
+    "object": "well for the house",
+    "chunk_id": 26
+  },
+  {
+    "subject": "Lord Glenarvan",
+    "predicate": "promised",
+    "object": "to keep Mary at Malcolm Castle like a daughter",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The boy",
+    "predicate": "glowed",
+    "object": "with holy and filial pride",
+    "chunk_id": 26
+  },
+  {
+    "subject": "Mary",
+    "predicate": "covered",
+    "object": "her brother's face with kisses",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The children",
+    "predicate": "gazed",
+    "object": "silently into the shadowy obscurity of the night",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The children",
+    "predicate": "experienced",
+    "object": "a strange, a seemingly supernatural event",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The children",
+    "predicate": "thought",
+    "object": "they heard a voice issue",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The voice",
+    "predicate": "issued",
+    "object": "from the midst of the waves",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The voice",
+    "predicate": "stirred",
+    "object": "every fibre of their hearts",
+    "chunk_id": 26
+  },
+  {
+    "subject": "Robert",
+    "predicate": "cried",
+    "object": "'Mary, did you hear?'",
+    "chunk_id": 26
+  },
+  {
+    "subject": "Mary",
+    "predicate": "pale with emotion",
+    "object": "thought--yes, I thought like you.",
+    "chunk_id": 26
+  },
+  {
+    "subject": "Both children",
+    "predicate": "cried simultaneously",
+    "object": "'My father my father!'",
+    "chunk_id": 26
+  },
+  {
+    "subject": "Mary Grant",
+    "predicate": "sank",
+    "object": "senseless into her brother's arms",
+    "chunk_id": 26
+  },
+  {
+    "subject": "Robert",
+    "predicate": "cried",
+    "object": "'Help!'",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The man at the helm",
+    "predicate": "hastened",
+    "object": "to Miss Grant's assistance",
+    "chunk_id": 26
+  },
+  {
+    "subject": "Mary Grant",
+    "predicate": "recovered consciousness",
+    "object": "and cried: 'My father, my father is yonder!'",
+    "chunk_id": 26
+  },
+  {
+    "subject": "Mary Grant",
+    "predicate": "arose",
+    "object": "and leaned over the boat",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The island",
+    "predicate": "was scanned",
+    "object": "by the passengers",
+    "chunk_id": 26
+  },
+  {
+    "subject": "Robert",
+    "predicate": "uttered a cry",
+    "object": "He maintained that he saw two men running and gesticulating, while a third was waving a flag",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The man on the beach",
+    "predicate": "was standing",
+    "object": "between two others",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The man on the beach",
+    "predicate": "had a form",
+    "object": "tall and stout",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The man on the beach",
+    "predicate": "had a countenance",
+    "object": "weather-beaten yet pleasant",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The man on the beach",
+    "predicate": "betrayed",
+    "object": "a strong resemblance to the features of Mary and Robert Grant",
+    "chunk_id": 26
+  },
+  {
+    "subject": "The children",
+    "predicate": "had not deceived themselves",
+    "object": "It was their father, it was Captain Grant",
+    "chunk_id": 26
+  },
+  {
+    "subject": "Captain Mangles",
+    "predicate": "descried",
+    "object": "the lighthouse of Cape Clear",
+    "chunk_id": 27
+  },
+  {
+    "subject": "The vessel",
+    "predicate": "entered",
+    "object": "St George's Channel",
+    "chunk_id": 27
+  },
+  {
+    "subject": "The vessel",
+    "predicate": "passed into",
+    "object": "the Frith of Clyde",
+    "chunk_id": 27
+  },
+  {
+    "subject": "They",
+    "predicate": "anchored at",
+    "object": "Dumbarton",
+    "chunk_id": 27
+  },
+  {
+    "subject": "They",
+    "predicate": "reached",
+    "object": "Malcolm Castle",
+    "chunk_id": 27
+  },
+  {
+    "subject": "Mary Grant",
+    "predicate": "married",
+    "object": "John Mangles",
+    "chunk_id": 27
+  },
+  {
+    "subject": "Robert",
+    "predicate": "was arranged to be",
+    "object": "a sailor",
+    "chunk_id": 27
+  },
+  {
+    "subject": "An amiable lady of thirty",
+    "predicate": "fell in love with",
+    "object": "Paganel",
+    "chunk_id": 27
+  }
+]

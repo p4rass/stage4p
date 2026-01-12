@@ -1,0 +1,19 @@
+{
+    "total_claims": 531,
+    "verdict_counts": {
+        "CONSISTENT": 95,
+        "INCONSISTENT": 4,
+        "UNCERTAIN": 212,
+        "NO_EVIDENCE": 220
+    },
+    "cumulative_confidence": {
+        "support": 4839.56,
+        "contradict": 112.2,
+        "neutral": 973.91
+    },
+    "final_consistency_flag": 1,
+    "decision_rule": {
+        "min_contradict_claims": 5,
+        "min_contradict_confidence": 120.0
+    }
+}
